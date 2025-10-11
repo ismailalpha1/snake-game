@@ -84,8 +84,8 @@ int main(int argc, char **argv)
 {
     while(!isGameOver) {
         fill_board();
-        print_board();
         draw_snake();
+        print_board();
         read_keyboard();
     }
 
